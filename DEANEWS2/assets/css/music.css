@@ -1,0 +1,161 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 3rem;
+  
+}
+
+.section #hero-text {
+  flex: 1;
+}
+
+.hero-text .meta {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-bottom: 0.5rem;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.hero-text p {
+  line-height: 1.6;
+}
+
+.hero-image {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 350px;
+  border-radius: 8px;
+}
+/*==========CARD=====================*/
+
+
+.music-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 4 kolom sejajar */
+  gap: 20px;
+  justify-items: center;
+}
+
+.music-card {
+  background: #fff;
+  padding: 10px;
+  text-align: left;
+}
+
+.music-card img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.music-card a h3 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+  margin: 5px 0;
+}
+
+.music-card a p {
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+}
+
+/* ====== MUSIC DETAIL SECTION ====== */
+.music-detail {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 50px 10%;
+  background-color: #fffdf0;
+  flex-wrap: wrap;
+}
+
+.music-image img {
+  width: 300px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ====== INFO AREA ====== */
+.music-info {
+  max-width: 600px;
+}
+
+.music-title {
+  font-size: 28px;
+  color: #8b0000;
+  margin-bottom: 8px;
+}
+
+.music-artist,
+.music-date {
+  color: #555;
+  margin: 4px 0;
+}
+
+.music-player {
+  width: 100%;
+  margin: 20px 0;
+}
+
+/* ====== DESCRIPTION ====== */
+.music-desc {
+  text-align: justify;
+  line-height: 1.8;
+}
+/* ====== LIRIK MUSIK ====== */
+.music-lyrics {
+    margin-top: 30px;
+    line-height: 1.7;
+}
+
+.music-lyrics h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.music-lyrics h3 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #888;
+    margin-top: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.music-lyrics p {
+    font-size: 16px;
+    margin-top: 10px;
+    white-space: pre-line;
+}
+
+/* ====== BACK BUTTON ====== */
+.back-wrapper {
+  margin-top: 30px;
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #b22222;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
